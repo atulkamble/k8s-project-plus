@@ -715,7 +715,6 @@ kubectl get events --sort-by=.metadata.creationTimestamp
 ```
 
 ### Useful Aliases
-
 ```bash
 alias k='kubectl'
 alias kgp='kubectl get pods'
